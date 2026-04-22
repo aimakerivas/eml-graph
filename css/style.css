@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+#formula {
+  margin: 10px;
+  font-size: 18px;
+}
+
+circle {
+  stroke: #333;
+  stroke-width: 1.5;
+  cursor: pointer;
+}
+
+.link {
+  stroke: #999;
+  stroke-opacity: 0.6;
+}
+
+.core {
+  fill: #ff6b6b;
+}
+
+.func {
+  fill: #51cf66;
+}
+
+.var {
+  fill: #ffd43b;
+}
+
+.extra {
+  fill: #74c0fc;
+  opacity: 0.4;
+}
+
+.highlight {
+  stroke: black;
+  stroke-width: 3;
+}
